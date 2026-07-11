@@ -1,0 +1,829 @@
+[22:41:08] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.19.3
+[22:41:12] [main/WARN]: Warnings were found!
+ - Mod 'Spawn Animations' (spawnanimations) 1.11.5+mod recommends any version of midnightlib, which is missing!
+	 - You should install any version of midnightlib for the optimal experience.
+ - Mod 'Spawn Animations' (spawnanimations) 1.11.5+mod recommends any version of mr_spawn_animationscompats, which is missing!
+	 - You should install any version of mr_spawn_animationscompats for the optimal experience.
+[22:41:12] [main/INFO]: Loading 150 mods:
+	- almanac 1.5.2
+	- balm 21.0.60
+	   \-- kuma_api 21.0.8
+	- bclib 21.0.13
+	- bettercaves 1.21.1-Fabric-3.1.4
+	   \-- org_reflections_reflections 0.10.2
+	- betterdeserttemples 1.21.1-Fabric-4.1.5
+	   \-- org_reflections_reflections 0.10.2
+	- betterdungeons 1.21.1-Fabric-5.1.4
+	   \-- org_reflections_reflections 0.10.2
+	- betterend 21.0.11
+	- betterendisland 1.21.1-Fabric-3.1.2
+	   \-- org_reflections_reflections 0.10.2
+	- betterfortresses 1.21.1-Fabric-3.1.5
+	   \-- org_reflections_reflections 0.10.2
+	- betterjungletemples 1.21.1-Fabric-3.1.2
+	   \-- org_reflections_reflections 0.10.2
+	- bettermineshafts 1.21.1-Fabric-5.1.1
+	   \-- org_reflections_reflections 0.10.2
+	- betternether 21.0.11
+	- betteroceanmonuments 1.21.1-Fabric-4.1.2
+	   \-- org_reflections_reflections 0.10.2
+	- bettervillage 3.3.1
+	- betterwitchhuts 1.21.1-Fabric-4.1.1
+	   \-- org_reflections_reflections 0.10.2
+	- chunky 1.4.23
+	- cloth-config 15.0.140
+	   \-- cloth-basic-math 0.6.1
+	- collective 8.39
+	- creeperoverhaul 4.0.6
+	   \-- com_teamresourceful_resourceful-cosmetics-4j 1.0.3
+	- deeper_oceans 2.0.1
+	   \-- apollib 1.1.4
+	        \-- de_marhali_json5-java 3.0.0
+	- deeperdarker 1.3.3-plus-b
+	   \-- customportalapi 0.0.1-beta67-1.21
+	- echoes_of_the_end__structures_ 12.0.13
+	- endrem 6.0.2
+	- fabric-api 0.116.13+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.1.15+6573ed8c19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.7+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.12.0+c3656daa19
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.7+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.2.38+60a6976219
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.14+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.2.0+3b3cb2e819
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.1+d30f6a7919
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.16+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.2+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.69+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.72+df3654b319
+	   |-- fabric-rendering-v1 5.1.0+ab4c25a019
+	   |-- fabric-resource-conditions-api-v1 4.3.0+8dc279b119
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.26+639b4c0719
+	   |-- fabric-screen-handler-api-v1 1.3.91+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-transfer-api-v1 5.4.4+7b3d111d19
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-language-kotlin 1.13.12+kotlin.2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.4.0
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.33.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.11.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.11.0
+	- fabricloader 0.19.3
+	   \-- mixinextras 0.5.4
+	- ferritecore 7.0.3
+	- geckolib 4.9.2
+	- hardcorerevival 21.1.16
+	- hopobetterruinedportal 1.4.4
+	- hybrid-aquatic 1.5.5
+	- incendium 5.4.3
+	- java 21
+	- letmedespawn 1.5.0
+	- libraryferret 4.0.0
+	- lithium 0.15.2+mc1.21.1
+	- lithostitched 1.7.13
+	- minecraft 1.21.1
+	- modernfix 5.25.1+mc1.21.1
+	- mr_true_ending 1-v1.1.4d
+	- owo 0.13.0-alpha.15+1.21
+	   |-- blue_endless_jankson 1.2.2
+	   |-- io_wispforest_endec 0.1.5.1
+	   |-- io_wispforest_endec_gson 0.1.3.1
+	   |-- io_wispforest_endec_jankson 0.1.3.1
+	   \-- io_wispforest_endec_netty 0.1.2
+	- placeholder-api 2.4.2+1.21
+	- platform 1.3.3
+	- resourcefulconfig 3.0.11
+	- resourcefullib 3.0.12
+	   |-- com_teamresourceful_bytecodecs 1.1.2
+	   \-- com_teamresourceful_yabn 1.0.3
+	- rottencreatures 1.1.2
+	- spawnanimations 1.11.5+mod
+	- tectonic 3.0.26
+	   \-- apollib 1.1.4
+	        \-- de_marhali_json5-java 3.0.0
+	- terrablender 4.1.0.8
+	   |-- com_electronwill_night-config_core 3.6.7
+	   \-- com_electronwill_night-config_toml 3.6.7
+	- terralith 2.6.2
+	- tlc 2.1.0
+	- treeharvester 9.1
+	- veinminer 2.10.3
+	   \-- fabric-permissions-api-v0 0.3.1
+	- wover 21.0.13
+	   |-- wover-biome 21.0.13
+	   |-- wover-block 21.0.13
+	   |-- wover-common 21.0.13
+	   |-- wover-core 21.0.13
+	   |-- wover-datagen 21.0.13
+	   |-- wover-events 21.0.13
+	   |-- wover-feature 21.0.13
+	   |-- wover-generator 21.0.13
+	   |-- wover-item 21.0.13
+	   |-- wover-math 21.0.13
+	   |-- wover-preset 21.0.13
+	   |-- wover-recipe 21.0.13
+	   |-- wover-structure 21.0.13
+	   |-- wover-surface 21.0.13
+	   |-- wover-tag 21.0.13
+	   |-- wover-ui 21.0.13
+	   \-- wunderlib 21.0.8
+	- yet_another_config_lib_v3 3.8.2+1.21.1-fabric
+	   |-- com_twelvemonkeys_common_common-image 3.12.0
+	   |-- com_twelvemonkeys_common_common-io 3.12.0
+	   |-- com_twelvemonkeys_common_common-lang 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-core 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-metadata 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-webp 3.12.0
+	   |-- org_quiltmc_parsers_gson 0.2.1
+	   \-- org_quiltmc_parsers_json 0.2.1
+	- yungsapi 1.21.1-Fabric-5.1.6
+	   |-- org_javassist_javassist 3.29.2-GA
+	   \-- org_reflections_reflections 0.10.2
+	- yungscavebiomes 1.21.1-Fabric-3.1.1
+	   \-- org_reflections_reflections 0.10.2
+[22:41:13] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspaces/modpack/servidor_minecraft/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[22:41:13] [main/INFO]: Compatibility level set to JAVA_21
+[22:41:13] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:41:13] [main/INFO]: Option 'mixin.entity.collisions.fluid' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.entity.collisions.fluid=false'.
+[22:41:13] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
+[22:41:13] [main/INFO]: Option 'mixin.experimental.entity.block_caching.fluid_pushing' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.fluid_pushing=false'.
+[22:41:13] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
+[22:41:13] [main/INFO]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
+[22:41:13] [main/INFO]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
+[22:41:13] [main/INFO]: Loaded configuration file for Lithium: 150 options available, 0 override(s) found
+[22:41:14] [main/INFO]: Loaded configuration file for ModernFix 5.25.1+mc1.21.1: 65 options available, 0 override(s) found
+[22:41:14] [main/INFO]: Applying Nashorn fix
+[22:41:14] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:41:14] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:41:14] [main/WARN]: Error loading class: com/tom/storagemod/block/entity/StorageTerminalBlockEntity (java.lang.ClassNotFoundException: com/tom/storagemod/block/entity/StorageTerminalBlockEntity)
+[22:41:15] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/LanguageReader (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/LanguageReader)
+[22:41:15] [main/WARN]: @Mixin target xyz.nucleoid.server.translations.impl.language.LanguageReader was not found owo.mixins.json:extension.json5.LanguageReaderMixin from mod owo
+[22:41:15] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[22:41:15] [main/WARN]: Error loading class: net/minecraft/class_1044 (java.lang.ClassNotFoundException: net/minecraft/class_1044)
+[22:41:15] [main/WARN]: @Mixin target net.minecraft.class_1044 was not found owo.mixins.json:ui.access.AbstractTextureAccessor from mod owo
+[22:41:15] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[22:41:18] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[22:41:21] [main/INFO]: Vanilla bootstrap took 5427 milliseconds
+[22:41:22] [main/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.fabric.compat.FabricPermissionsAPIIntegration@512bbc35
+[22:41:22] [main/INFO]: Reflections took 36 ms to scan 1 urls, producing 0 keys and 0 values
+[22:41:22] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 0 keys and 0 values
+[22:41:22] [main/INFO]: Reflections took 10 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:22] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:22] [main/INFO]: Reflections took 3 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:22] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:23] [main/INFO]: Reflections took 0 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:23] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:23] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 2 values
+[22:41:23] [main/INFO]: =^..^=    BetterNether for 1.21    =^..^=
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[22:41:23] [main/INFO]: Loading Collective version 8.39.
+[22:41:24] [main/ERROR]: No data fixer registered for jungle_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for bamboo_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for desert_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for badlands_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for hills_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for savannah_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for mushroom_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for swamp_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for dripstone_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for cave_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for dark_oak_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for spruce_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for beach_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for snowy_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for ocean_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for birch_creeper
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:angler_fish
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:sculk_centipede
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:sculk_leech
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:sculk_snapper
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:shattered
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:shriek_worm
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:sludge
+[22:41:24] [main/ERROR]: No data fixer registered for deeperdarker:stalker
+[22:41:24] [main/ERROR]: No data fixer registered for crystallized_amber
+[22:41:24] [main/ERROR]: No data fixer registered for sculk_jaw
+[22:41:24] [main/INFO]: End Remastered config loaded with success
+[22:41:24] [main/INFO]: End Remastered eyes loaded with success
+[22:41:25] [main/INFO]: Initializing Hybrid Aquatic
+[22:41:25] [main/INFO]: Hybrid Aquatic loaded.
+[22:41:25] [main/ERROR]: No data fixer registered for african_butterflyfish
+[22:41:25] [main/ERROR]: No data fixer registered for damselfish
+[22:41:25] [main/ERROR]: No data fixer registered for flying_fish
+[22:41:25] [main/ERROR]: No data fixer registered for anglerfish
+[22:41:25] [main/ERROR]: No data fixer registered for snailfish
+[22:41:25] [main/ERROR]: No data fixer registered for barreleye
+[22:41:25] [main/ERROR]: No data fixer registered for barracuda
+[22:41:25] [main/ERROR]: No data fixer registered for betta
+[22:41:25] [main/ERROR]: No data fixer registered for pearlfish
+[22:41:25] [main/ERROR]: No data fixer registered for stingray
+[22:41:25] [main/ERROR]: No data fixer registered for manta_ray
+[22:41:25] [main/ERROR]: No data fixer registered for parrotfish
+[22:41:25] [main/ERROR]: No data fixer registered for wrasse
+[22:41:25] [main/ERROR]: No data fixer registered for surgeonfish
+[22:41:25] [main/ERROR]: No data fixer registered for clownfish
+[22:41:25] [main/ERROR]: No data fixer registered for boxfish
+[22:41:25] [main/ERROR]: No data fixer registered for discus
+[22:41:25] [main/ERROR]: No data fixer registered for dragonfish
+[22:41:25] [main/ERROR]: No data fixer registered for flashlight_fish
+[22:41:25] [main/ERROR]: No data fixer registered for squirrelfish
+[22:41:25] [main/ERROR]: No data fixer registered for goldfish
+[22:41:25] [main/ERROR]: No data fixer registered for carp
+[22:41:25] [main/ERROR]: No data fixer registered for trout
+[22:41:25] [main/ERROR]: No data fixer registered for sunfish
+[22:41:25] [main/ERROR]: No data fixer registered for shiner
+[22:41:25] [main/ERROR]: No data fixer registered for gourami
+[22:41:25] [main/ERROR]: No data fixer registered for pleco
+[22:41:25] [main/ERROR]: No data fixer registered for lionfish
+[22:41:25] [main/ERROR]: No data fixer registered for mahi
+[22:41:25] [main/ERROR]: No data fixer registered for moray_eel
+[22:41:25] [main/ERROR]: No data fixer registered for needlefish
+[22:41:25] [main/ERROR]: No data fixer registered for mackerel
+[22:41:25] [main/ERROR]: No data fixer registered for herring
+[22:41:25] [main/ERROR]: No data fixer registered for oscar
+[22:41:25] [main/ERROR]: No data fixer registered for opah
+[22:41:25] [main/ERROR]: No data fixer registered for piranha
+[22:41:25] [main/ERROR]: No data fixer registered for ratfish
+[22:41:25] [main/ERROR]: No data fixer registered for rockfish
+[22:41:25] [main/ERROR]: No data fixer registered for sea_bass
+[22:41:25] [main/ERROR]: No data fixer registered for john_dory
+[22:41:25] [main/ERROR]: No data fixer registered for sea_angel
+[22:41:25] [main/ERROR]: No data fixer registered for seahorse
+[22:41:25] [main/ERROR]: No data fixer registered for seadragon
+[22:41:25] [main/ERROR]: No data fixer registered for stonefish
+[22:41:25] [main/ERROR]: No data fixer registered for ocean_sunfish
+[22:41:25] [main/ERROR]: No data fixer registered for tetra
+[22:41:25] [main/ERROR]: No data fixer registered for pupfish
+[22:41:25] [main/ERROR]: No data fixer registered for tiger_barb
+[22:41:25] [main/ERROR]: No data fixer registered for blowfish
+[22:41:25] [main/ERROR]: No data fixer registered for triggerfish
+[22:41:25] [main/ERROR]: No data fixer registered for tuna
+[22:41:25] [main/ERROR]: No data fixer registered for golden_dorado
+[22:41:25] [main/ERROR]: No data fixer registered for oarfish
+[22:41:25] [main/ERROR]: No data fixer registered for coelacanth
+[22:41:25] [main/ERROR]: No data fixer registered for danio
+[22:41:25] [main/ERROR]: No data fixer registered for arrow_squid
+[22:41:25] [main/ERROR]: No data fixer registered for firefly_squid
+[22:41:25] [main/ERROR]: No data fixer registered for cuttlefish
+[22:41:25] [main/ERROR]: No data fixer registered for octopus
+[22:41:25] [main/ERROR]: No data fixer registered for vampire_squid
+[22:41:25] [main/ERROR]: No data fixer registered for umbrella_octopus
+[22:41:25] [main/ERROR]: No data fixer registered for nautilus
+[22:41:25] [main/ERROR]: No data fixer registered for coconut_crab
+[22:41:25] [main/ERROR]: No data fixer registered for dungeness_crab
+[22:41:25] [main/ERROR]: No data fixer registered for crayfish
+[22:41:25] [main/ERROR]: No data fixer registered for fiddler_crab
+[22:41:25] [main/ERROR]: No data fixer registered for flower_crab
+[22:41:25] [main/ERROR]: No data fixer registered for ghost_crab
+[22:41:25] [main/ERROR]: No data fixer registered for hermit_crab
+[22:41:25] [main/ERROR]: No data fixer registered for horseshoe_crab
+[22:41:25] [main/ERROR]: No data fixer registered for lightfoot_crab
+[22:41:25] [main/ERROR]: No data fixer registered for decorator_crab
+[22:41:25] [main/ERROR]: No data fixer registered for lobster
+[22:41:25] [main/ERROR]: No data fixer registered for shrimp
+[22:41:25] [main/ERROR]: No data fixer registered for vampire_crab
+[22:41:25] [main/ERROR]: No data fixer registered for spider_crab
+[22:41:25] [main/ERROR]: No data fixer registered for yeti_crab
+[22:41:25] [main/ERROR]: No data fixer registered for giant_isopod
+[22:41:25] [main/ERROR]: No data fixer registered for karkinos
+[22:41:25] [main/ERROR]: No data fixer registered for karcinogen
+[22:41:25] [main/ERROR]: No data fixer registered for karcinoma
+[22:41:25] [main/ERROR]: No data fixer registered for sea_slug
+[22:41:25] [main/ERROR]: No data fixer registered for sea_cucumber
+[22:41:25] [main/ERROR]: No data fixer registered for sea_urchin
+[22:41:25] [main/ERROR]: No data fixer registered for starfish
+[22:41:25] [main/ERROR]: No data fixer registered for crown_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for big_red_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for cosmic_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for firework_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for barrel_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for box_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for blue_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for cepheidae_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for lions_mane_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for mauve_stinger
+[22:41:25] [main/ERROR]: No data fixer registered for moon_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for nomura_jellyfish
+[22:41:25] [main/ERROR]: No data fixer registered for sea_nettle
+[22:41:25] [main/ERROR]: No data fixer registered for basking_shark
+[22:41:25] [main/ERROR]: No data fixer registered for bull_shark
+[22:41:25] [main/ERROR]: No data fixer registered for frilled_shark
+[22:41:25] [main/ERROR]: No data fixer registered for hound_shark
+[22:41:25] [main/ERROR]: No data fixer registered for lantern_shark
+[22:41:25] [main/ERROR]: No data fixer registered for great_white_shark
+[22:41:25] [main/ERROR]: No data fixer registered for hammerhead_shark
+[22:41:25] [main/ERROR]: No data fixer registered for thresher_shark
+[22:41:25] [main/ERROR]: No data fixer registered for tiger_shark
+[22:41:25] [main/ERROR]: No data fixer registered for whale_shark
+[22:41:25] [main/ERROR]: No data fixer registered for otter
+[22:41:25] [main/INFO]: Processing wover.datapack.registry Entrypoints
+[22:41:25] [main/INFO]:     - Processing Entrypoint: org.betterx.wover.entrypoint.BiomeDatapackRegistryEntrypoint
+[22:41:25] [main/INFO]:     - Processing Entrypoint: org.betterx.wover.entrypoint.FeatureDatapackRegistryEntrypoint
+[22:41:25] [main/INFO]:     - Processing Entrypoint: org.betterx.wover.entrypoint.ItemDatapackRegistryEntrypoint
+[22:41:25] [main/INFO]:     - Processing Entrypoint: org.betterx.wover.entrypoint.StructureDatapackRegistryEntrypoint
+[22:41:25] [main/INFO]:     - Processing Entrypoint: org.betterx.wover.entrypoint.SurfaceDatapackRegistryEntrypoint
+[22:41:25] [main/INFO]: Loading Hybrid Aquatic config file
+[22:41:25] [main/INFO]: Initialize mod Library Ferret
+[22:41:25] [main/INFO]: Initialized mod Library Ferret
+[22:41:26] [main/INFO]: dead people should put things in their grave, I have bills to pay - Blodgharm
+[22:41:26] [main/ERROR]: No data fixer registered for burned
+[22:41:26] [main/ERROR]: No data fixer registered for frostbitten
+[22:41:26] [main/ERROR]: No data fixer registered for swampy
+[22:41:26] [main/ERROR]: No data fixer registered for undead_miner
+[22:41:26] [main/ERROR]: No data fixer registered for mummy
+[22:41:26] [main/ERROR]: No data fixer registered for glacial_hunter
+[22:41:26] [main/ERROR]: No data fixer registered for hunter_wolf
+[22:41:26] [main/ERROR]: No data fixer registered for scarab
+[22:41:26] [main/ERROR]: No data fixer registered for dead_beard
+[22:41:26] [main/ERROR]: No data fixer registered for zombie_lackey
+[22:41:26] [main/ERROR]: No data fixer registered for skeleton_lackey
+[22:41:26] [main/ERROR]: No data fixer registered for immortal
+[22:41:26] [main/ERROR]: No data fixer registered for zap
+[22:41:26] [main/ERROR]: No data fixer registered for primed_tnt_barrel
+[22:41:26] [main/INFO]: [Spawn Animations] Loaded Spawn Animations by Tschipcraft successfully!
+[22:41:26] [main/INFO]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[22:41:26] [main/INFO]: Registered region minecraft:nether to index 0 for type NETHER
+[22:41:26] [main/INFO]: Registered region yungscavebiomes:overworld to index 1 for type OVERWORLD
+[22:41:26] [main/INFO]: Lost Castle config loaded successfully
+[22:41:26] [main/INFO]: Veinminer Version: 2.10.3 (fabric)
+[22:41:26] [main/INFO]: Reflections took 3 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:26] [main/INFO]: Reflections took 3 ms to scan 1 urls, producing 1 keys and 3 values
+[22:41:26] [main/INFO]: Reflections took 29 ms to scan 1 urls, producing 5 keys and 66 values
+[22:41:26] [DefaultDispatcher-worker-1/INFO]: veinminer is up to date
+[22:41:26] [main/INFO]: Reflections took 20 ms to scan 1 urls, producing 5 keys and 66 values
+[22:41:27] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[22:41:27] [main/INFO]: Ignoring Patch{ModCore: bclib (bclib):3.0.11:196619}
+[22:41:27] [main/INFO]: Ignoring Patch{ModCore: betternether (betternether):5.3.5:328453}
+[22:41:27] [main/INFO]: Ignoring Patch{ModCore: betternether (betternether):8.2.2:524802}
+[22:41:27] [main/INFO]: Ignoring Patch{ModCore: betternether (betternether):9.0.1:589825}
+[22:41:27] [main/INFO]: Running Pre Patchers on ./world/.
+[22:41:27] [main/INFO]: Everything up to date
+[22:41:28] [main/INFO]: StructureSet modified for minecraft:village : Now using custom village configuration (can be disabled in the better villages config: boolean.villages.enabled_custom_config).
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (7bcaf642)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (14185b87)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (12b8eb47)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (34d2c671)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (70316eef)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:28] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (4f28bf99)
+[22:41:28] [main/INFO]: Unable to build Biome List yet
+[22:41:28] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:28] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:amber_land
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:amber_land
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:blossoming_spires
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:blossoming_spires
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:bone_reef (class_4762[temperature=-100, humidity=-500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:chorus_forest
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:crimson_glowing_woods (class_4762[temperature=4000, humidity=-500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:crimson_pinewood (class_4762[temperature=3500, humidity=1000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:crystal_mountains
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:crystal_mountains
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:dragon_graveyards
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:dragon_graveyards
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:dry_shrubland
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:dry_shrubland
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:dust_wastelands
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:flooded_deltas (class_4762[temperature=-3000, humidity=-100, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1750])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:foggy_mushroomland
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:foggy_mushroomland
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:glowing_grasslands
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:glowing_grasslands
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:gravel_desert (class_4762[temperature=-1000, humidity=1000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=2000])
+[22:41:29] [main/INFO]: Adding Small End Island Biome to Fabric: betterend:ice_starfield
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:lantern_woods
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:lantern_woods
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:magma_land (class_4762[temperature=8000, humidity=-7000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:megalake
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:megalake
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:megalake_grove
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:megalake_grove
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:neon_oasis
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:neon_oasis
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_grasslands (class_4762[temperature=0, humidity=7000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_jungle (class_4762[temperature=5000, humidity=8000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_mushroom_forest (class_4762[temperature=0, humidity=7000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_mushroom_forest_edge (class_4762[temperature=0, humidity=7000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1000])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_swampland (class_4762[temperature=1000, humidity=8000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1000])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:nether_swampland_terraces (class_4762[temperature=800, humidity=8500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1000])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:old_fungiwoods (class_4762[temperature=0, humidity=6500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:old_swampland (class_4762[temperature=1000, humidity=7500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1000])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:old_warped_woods (class_4762[temperature=0, humidity=5500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=3750])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:painted_mountains
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:painted_mountains
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:poor_nether_grasslands (class_4762[temperature=0, humidity=3000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:shadow_forest
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:shadow_forest
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:soul_plain (class_4762[temperature=100, humidity=-5000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:sulfuric_bone_reef (class_4762[temperature=0, humidity=6000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=3700])
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:sulphur_springs
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:sulphur_springs
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:umbra_valley
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:umbra_valley
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:umbrella_jungle
+[22:41:29] [main/INFO]: Adding End Highland Biome to Fabric: betterend:umbrella_jungle
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:upside_down_forest (class_4762[temperature=4500, humidity=8000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1250])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:upside_down_forest_cleared (class_4762[temperature=4500, humidity=3000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=1250])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:wart_forest (class_4762[temperature=-5000, humidity=5000, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Adding Nether Biome to Fabric: betternether:wart_forest_edge (class_4762[temperature=-5000, humidity=4500, continentalness=0, erosion=0, depth=0, weirdness=0, offset=0])
+[22:41:29] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (fdc2cb1)
+[22:41:29] [main/INFO]: Unable to build Biome List yet
+[22:41:29] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:29] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:29] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (27a645bc)
+[22:41:29] [main/INFO]: Unable to build Biome List yet
+[22:41:29] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:29] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:29] [Worker-Main-3/ERROR]: Unable to building bartering table
+[22:41:30] [main/INFO]: Disabling Recipe: bclib:test_star
+[22:41:31] [main/INFO]: Loaded 3118 recipes
+[22:41:31] [main/INFO]: Added 0 recipes in 4ms
+[22:41:31] [main/ERROR]: Failed to load function true_ending:boss/init/init
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 37: Can't find element 'minecraft:knockback_resistance' of type 'minecraft:attribute' at position 33: ...resistance<--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 37: Can't find element 'minecraft:knockback_resistance' of type 'minecraft:attribute' at position 33: ...resistance<--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/ERROR]: Failed to load function spawnanimations:internal/entity/ehs/pehkui/hide
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/ERROR]: Failed to load function spawnanimations:internal/entity/ehs/pehkui/enderman/hide
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/ERROR]: Failed to load function spawnanimations:internal/entity/ehs/pehkui/enderman/unhide
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/ERROR]: Failed to load function spawnanimations:internal/entity/ehs/pehkui/check_installed
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/ERROR]: Failed to load function spawnanimations:internal/entity/ehs/pehkui/unhide
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 4: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at knot/net.minecraft.class_2158.method_9195(class_2158.java:80) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_5349.method_29451(class_5349.java:89) ~[server-intermediary.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[22:41:31] [main/INFO]: Loaded 3398 advancements
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (4a7577)
+[22:41:31] [main/INFO]: Added 5 Biomes
+[22:41:31] [main/INFO]:  - betterend:neon_oasis, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:megalake_grove, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:painted_mountains, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:31] [main/INFO]: No Barrens Biomes found. Disabling by using land Biomes
+[22:41:31] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:31] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.end.WoverEndBiomeSource
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (178519a)
+[22:41:31] [main/INFO]: Added 11 Biomes
+[22:41:31] [main/INFO]:  - betternether:upside_down_forest_cleared, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_warped_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:sulfuric_bone_reef, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_fungiwoods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_pinewood, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_glowing_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:poor_nether_grasslands, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_swampland, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:soul_plain, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:nether_swampland_terraces, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:flooded_deltas, subbiomes=1
+[22:41:31] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:31] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:31] [main/INFO]: Added Tags for 1 fabric biomes in 40.32 ms
+[22:41:31] [main/INFO]: Added 6 biomes to wover:is_end/highland in 3.012 ms
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (4a7577)
+[22:41:31] [main/INFO]: Added 5 Biomes
+[22:41:31] [main/INFO]:  - betterend:neon_oasis, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:megalake_grove, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:painted_mountains, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:31] [main/INFO]: No Barrens Biomes found. Disabling by using land Biomes
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (fdc2cb1)
+[22:41:31] [main/INFO]: Added 5 Biomes
+[22:41:31] [main/INFO]:  - betterend:neon_oasis, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:megalake_grove, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:painted_mountains, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:31] [main/INFO]: No Barrens Biomes found. Disabling by using land Biomes
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (fdc2cb1)
+[22:41:31] [main/INFO]: Added 5 Biomes
+[22:41:31] [main/INFO]:  - betterend:neon_oasis, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:megalake_grove, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:painted_mountains, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:31] [main/INFO]: No Barrens Biomes found. Disabling by using land Biomes
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (178519a)
+[22:41:31] [main/INFO]: Added 11 Biomes
+[22:41:31] [main/INFO]:  - betternether:upside_down_forest_cleared, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_warped_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:sulfuric_bone_reef, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_fungiwoods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_pinewood, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_glowing_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:poor_nether_grasslands, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_swampland, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:soul_plain, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:nether_swampland_terraces, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:flooded_deltas, subbiomes=1
+[22:41:31] [main/INFO]: Enforcing Correct Generator for minecraft:the_nether.
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (178519a)
+[22:41:31] [main/INFO]: Added 11 Biomes
+[22:41:31] [main/INFO]:  - betternether:upside_down_forest_cleared, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_warped_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:sulfuric_bone_reef, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_fungiwoods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_pinewood, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_glowing_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:poor_nether_grasslands, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_swampland, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:soul_plain, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:nether_swampland_terraces, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:flooded_deltas, subbiomes=1
+[22:41:31] [main/INFO]: Make sure features are loaded from terrablender:org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:31] [main/INFO]: Created WoverChunkGenerator with org.betterx.wover.generator.impl.biomesource.nether.WoverNetherBiomeSource
+[22:41:31] [main/INFO]: Loading World with initially configured Dimensions.
+[22:41:31] [main/WARN]: Initial datapack load took 4.232 s
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - Nether BiomeSource (178519a)
+[22:41:31] [main/INFO]: Added 11 Biomes
+[22:41:31] [main/INFO]:  - betternether:upside_down_forest_cleared, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_warped_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:sulfuric_bone_reef, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_fungiwoods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_pinewood, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:crimson_glowing_woods, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:poor_nether_grasslands, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:old_swampland, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:soul_plain, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:nether_swampland_terraces, subbiomes=1
+[22:41:31] [main/INFO]:  - betternether:flooded_deltas, subbiomes=1
+[22:41:31] [main/INFO]: Updating Pickers for WoVer - The End  BiomeSource (fdc2cb1)
+[22:41:31] [main/INFO]: Added 5 Biomes
+[22:41:31] [main/INFO]:  - betterend:neon_oasis, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:megalake_grove, subbiomes=1
+[22:41:31] [main/INFO]:  - betterend:painted_mountains, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:31] [main/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:31] [main/INFO]: No Barrens Biomes found. Disabling by using land Biomes
+[22:41:31] [main/INFO]: Applied 171 biome modifications and added 138 tags to 135 of 221 biomes in 17.99 ms
+[22:41:31] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[22:41:32] [main/INFO]: Applied 1767 biome modifications to 221 of 221 new biomes in 146.6 ms
+[22:41:32] [Server thread/INFO]: Loaded structure spawn modifier for: ResourceKey[minecraft:worldgen/structure / minecraft:ocean_ruin_warm]
+[22:41:32] [Server thread/INFO]: Loaded structure spawn modifier for: ResourceKey[minecraft:worldgen/structure / minecraft:ruined_portal_ocean]
+[22:41:32] [Server thread/INFO]: Loaded structure spawn modifier for: ResourceKey[minecraft:worldgen/structure / minecraft:shipwreck]
+[22:41:32] [Server thread/WARN]: No player list available!
+[22:41:32] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[22:41:32] [Server thread/INFO]: Loading properties
+[22:41:32] [Server thread/INFO]: Default game type: SURVIVAL
+[22:41:32] [Server thread/INFO]: Generating keypair
+[22:41:32] [Server thread/INFO]: Starting Minecraft server on *:25565
+[22:41:32] [Server thread/INFO]: Using epoll channel type
+[22:41:32] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[22:41:32] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[22:41:32] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[22:41:32] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[22:41:32] [Server thread/INFO]: Preparing level "world"
+[22:41:32] [Server thread/INFO]: World Dimensions: 
+ - minecraft:the_end: 
+     WoVer - Chunk Generator (7fdf1ef7)
+         preset     = wover:normal
+         noise      = minecraft:end
+         features   = minecraft(5), betterend(127)
+     WoVer - The End  BiomeSource (fdc2cb1)
+         biomes     = 24
+         namespaces = betterend(19), minecraft(5)
+         seed       = 5934427645052088262
+         height     = 128
+         deciders   = 0
+         config     = EndConfig{mapVersion=hex, generatorVersion=vanilla, withVoidBiomes=true, innerVoidRadius=1024, voidBiomesSize=16, centerBiomesSize=16, landBiomesSize=16, barrensBiomesSize=16}
+ - minecraft:the_nether: 
+     WoVer - Chunk Generator (449f8396)
+         preset     = wover:normal
+         noise      = minecraft:nether
+         features   = minecraft(41), betternether(95), incendium(36)
+     WoVer - Nether BiomeSource (178519a)
+         biomes     = 35
+         namespaces = betternether(22), incendium(8), minecraft(5)
+         seed       = 0
+         height     = 192
+         config     = NetherConfig{mapVersion=hex, useVerticalBiomes=true, biomeSize=16, biomeSizeVertical=5}
+ - minecraft:overworld: 
+     class_3754 (59bd73e0)
+         preset     = wover:normal
+         noise      = minecraft:overworld
+         features   = terralith(386), minecraft(148), yungscavebiomes(20), hybrid-aquatic(14), tectonic(2)
+     class_4766 (71f344de)
+         biomes     = 150
+         namespaces = minecraft(53), terralith(95), yungscavebiomes(2)
+ - deeperdarker:otherside: 
+     class_3754 (75df5515)
+         preset     = none
+         noise      = deeperdarker:otherside
+         features   = minecraft(2), deeperdarker(44)
+     class_4766 (264e1ddf)
+         biomes     = 4
+         namespaces = deeperdarker(4)
+[22:41:32] [Server thread/INFO]: Merged 19 additional Surface Rules for Dimension minecraft:the_end => 20 (590.5 μs) using WoVer - The End  BiomeSource (fdc2cb1)
+    biomes     = 24
+    namespaces = betterend(19), minecraft(5)
+    seed       = 5934427645052088262
+    height     = 128
+    deciders   = 0
+    config     = EndConfig{mapVersion=hex, generatorVersion=vanilla, withVoidBiomes=true, innerVoidRadius=1024, voidBiomesSize=16, centerBiomesSize=16, landBiomesSize=16, barrensBiomesSize=16}
+[22:41:32] [Server thread/INFO]: Merged 22 additional Surface Rules for Dimension minecraft:the_nether => 147 (1.287 ms) using WoVer - Nether BiomeSource (178519a)
+    biomes     = 35
+    namespaces = betternether(22), incendium(8), minecraft(5)
+    seed       = 0
+    height     = 192
+    config     = NetherConfig{mapVersion=hex, useVerticalBiomes=true, biomeSize=16, biomeSizeVertical=5}
+[22:41:33] [Server thread/INFO]: Added 2 Biomes
+[22:41:33] [Server thread/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:33] [Server thread/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:33] [Server thread/INFO]: Added 2 Biomes
+[22:41:33] [Server thread/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:33] [Server thread/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:33] [Server thread/INFO]: Added 2 Biomes
+[22:41:33] [Server thread/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:33] [Server thread/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:33] [Server thread/INFO]: Added 2 Biomes
+[22:41:33] [Server thread/INFO]:  - minecraft:end_barrens, subbiomes=1
+[22:41:33] [Server thread/INFO]:  - minecraft:end_midlands, subbiomes=1
+[22:41:33] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[22:41:33] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.collections.chunk_tickets.SortedArraySetMixin. Skipping method.
+[22:41:33] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[22:41:33] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:34] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:35] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:35] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:36] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:37] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:37] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:37] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:37] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:38] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:39] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:39] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:40] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:40] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:41] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:42] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:42] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:42] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:43] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:43] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:44] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:44] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:45] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:45] [Worker-Main-3/WARN]: Method overwrite conflict for getChunk in bclib.mixins.common.json:SurfaceRulesContextAccessor from mod bclib, previously written by dev.worldgen.lithostitched.mixin.common.SurfaceRulesContextMixin. Skipping method.
+[22:41:45] [Worker-Main-3/WARN]: Method overwrite conflict for getStoneDepthBelow in bclib.mixins.common.json:SurfaceRulesContextAccessor from mod bclib, previously written by dev.worldgen.lithostitched.mixin.common.SurfaceRulesContextMixin. Skipping method.
+[22:41:45] [Worker-Main-3/WARN]: Method overwrite conflict for getChunk in wover.surface.mixins.common.json:SurfaceRulesContextAccessor from mod wover-surface, previously written by dev.worldgen.lithostitched.mixin.common.SurfaceRulesContextMixin. Skipping method.
+[22:41:45] [Worker-Main-3/WARN]: Method overwrite conflict for getStoneDepthBelow in wover.surface.mixins.common.json:SurfaceRulesContextAccessor from mod wover-surface, previously written by dev.worldgen.lithostitched.mixin.common.SurfaceRulesContextMixin. Skipping method.
+[22:41:45] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:45] [Worker-Main-3/INFO]: CREATING AND INIT'ING MASTER CONTROLLER...
+[22:41:46] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:46] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:46] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:47] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:47] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[22:41:48] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:48] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:49] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:49] [Worker-Main-1/INFO]: Preparing spawn area: 51%
+[22:41:50] [Worker-Main-2/INFO]: Preparing spawn area: 51%
+[22:41:50] [Server thread/INFO]: Time elapsed: 17251 ms
+[22:41:50] [Server thread/INFO]: Done (18.418s)! For help, type "help"
+[22:41:50] [Server thread/WARN]: Dedicated server took 52.343 seconds to load
+[22:44:54] [Server thread/INFO]: com.mojang.authlib.GameProfile@44111808[id=6e0acc6c-2fd3-372f-a2cd-59bf27cafb61,name=pikel_03,properties={}] lost connection: Disconnected
